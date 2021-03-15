@@ -1,1 +1,1 @@
-# Welcome to the Smapp wiki!
+# Smapp Home Page
