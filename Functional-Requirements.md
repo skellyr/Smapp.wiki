@@ -13,4 +13,4 @@
 |8| A user should be able to share a post | Med |Include in #2 |
 |9| A user should be able to register | High | None |
 |10| A user should be able to login | High | None |
-|10| A user should be able to logout | High | None |
+|11| A user should be able to logout | High | None |
